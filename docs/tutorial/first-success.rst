@@ -1,6 +1,13 @@
 First success (local UI)
 ========================
 
+.. note::
+
+   Read this page on the `rendered docs site
+   <https://ryan-howard-dev.github.io/sandbox-builder-docs/tutorial/first-success.html>`_
+   (GitHub Pages). Sphinx roles such as ``:doc:`` do not resolve in GitHub's
+   raw ``.rst`` file view.
+
 This tutorial gets you to a running Sandbox Builder UI and a confirmed health
 check. It does **not** require tier34, desktop packaging, or a cloud API key.
 

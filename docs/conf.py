@@ -9,6 +9,8 @@ extensions = []
 templates_path = ["_templates"]
 exclude_patterns = ["_build", "Thumbs.db", ".DS_Store"]
 
+# Project site: https://ryan-howard-dev.github.io/sandbox-builder-docs/
+html_baseurl = "https://ryan-howard-dev.github.io/sandbox-builder-docs/"
 html_theme = "furo"
 html_title = "Sandbox Builder Docs"
 html_theme_options = {

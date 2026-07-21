@@ -1,32 +1,23 @@
-# Publish this portfolio to GitHub
+# Publish / maintain
 
-The Sandbox Builder **product** stays private. Publish **only** this docs folder as its own repository.
+## Live site
 
-## One-time setup
+https://ryan-howard-dev.github.io/sandbox-builder-docs/
 
-```bash
-cd /path/to/sandbox-builder-docs
-git init
-git add .
-git commit -m "Initial Sandbox Builder documentation portfolio (Diátaxis + Sphinx)"
-gh repo create sandbox-builder-docs --public --source=. --remote=origin --push
+Pushes to `main` run `.github/workflows/deploy-docs.yml` (Sphinx → GitHub Pages).
+
+## First-time Pages enable (if the workflow fails on permissions)
+
+```powershell
+$gh = "C:\Program Files\GitHub CLI\gh.exe"
+& $gh api -X POST repos/Ryan-Howard-Dev/sandbox-builder-docs/pages -f build_type=workflow -f source[branch]=main -f source[path]=/
 ```
 
-Or create an empty public repo `Ryan-Howard-Dev/sandbox-builder-docs` on GitHub, then:
+Or: repo **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+
+## Local build
 
 ```bash
-git remote add origin https://github.com/Ryan-Howard-Dev/sandbox-builder-docs.git
-git branch -M main
-git push -u origin main
+pip install -r requirements.txt
+sphinx-build -b html docs docs/_build/html
 ```
-
-## Profile touch-ups
-
-1. GitHub profile bio example:  
-   `Technical Author · Diátaxis · Git / Linux / docs-as-code · SSRD`
-2. Pin **sandbox-builder-docs** (and optionally a docs-led Music Console repo).
-3. Keep product repos **private**.
-
-## Do not publish from the product tree
-
-Do not `git push` the full Conduit/Builder application source if your goal is IP protection. This directory is the public surface.
