@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 980" width="1200" height="980" role="img" aria-labelledby="title desc">
+<title id="title">Sandbox Builder: documented local-first workflow</title>
+<desc id="desc">The private Builder application has a local UI and offline compile templates marked ready in public operator documentation. Optional beta paths include bring-your-own-key and hosted compilation, desktop and local inference, separate tier34 health connection, and deployment preview or Harbor dry-run. The latter is not production host deployment. WASM compilation remains a stub and P2P generation is blocked. This figure documents status, not a new runtime verification.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#486476"/></marker></defs>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#172C44}.ready{fill:#EAF4F4;stroke:#B4CDD1;stroke-width:2}.beta{fill:#F0F3F7;stroke:#C1CDD8;stroke-width:2}.sc{font-size:21px;font-weight:700;letter-spacing:1px;fill:#205A65}.node{fill:#FFFFFF;stroke:#4F687E;stroke-width:2}.nt{font-size:24px;font-weight:700;text-anchor:middle}.sub{font-size:19px;fill:#44576B;text-anchor:middle}.edge{fill:none;stroke:#486476;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arrow)}.dash{stroke-dasharray:9 8}.label{font-size:17px;fill:#41576D}</style>
+<rect width="1200" height="980" fill="#F8FAFC"/>
+<text x="55" y="71" font-size="48" font-weight="700">Sandbox Builder</text>
+<text x="55" y="111" font-size="27" fill="#41576D">Documented local-first workflow and optional paths</text>
+<text x="55" y="140" font-size="19" fill="#556879">Public operator documentation · application source remains private</text>
+<rect class="ready" x="45" y="165" width="1110" height="240" rx="20"/><text class="sc" x="72" y="201">01  READY  ·  OFFLINE WORKFLOW</text>
+<rect class="node" x="90" y="258" width="420" height="100" rx="14"/><text class="nt" x="300" y="297">Builder local UI</text><text class="sub" x="300" y="326">Local learning and station path</text>
+<rect class="node" x="690" y="258" width="420" height="100" rx="14"/><text class="nt" x="900" y="297">Sand offline template compile</text><text class="sub" x="900" y="326">No AI key required</text>
+<path class="edge" d="M510 308H690"/>
+<rect class="beta" x="45" y="432" width="1110" height="405" rx="20"/><text class="sc" x="72" y="469">02  OPTIONAL  ·  DOCUMENTED BETA PATHS</text>
+<path class="edge dash" d="M300 358V417H600V499H325V527"/><path class="edge dash" d="M600 499H875V527"/><path class="edge dash" d="M600 499V653H325V681"/><path class="edge dash" d="M600 653H875V681"/>
+<rect class="node" x="90" y="527" width="470" height="112" rx="14"/><text class="nt" x="325" y="561">BYOK / hosted compile and chat</text><text class="sub" x="325" y="590">Provider credentials or entitlement</text><text class="sub" x="325" y="614">needed for optional service routes</text>
+<rect class="node" x="640" y="527" width="470" height="112" rx="14"/><text class="nt" x="875" y="561">Desktop shell + UI sidecar</text><text class="sub" x="875" y="590">Optional local model inference</text><text class="sub" x="875" y="614">requires packaging and model</text>
+<rect class="node" x="90" y="681" width="470" height="112" rx="14"/><text class="nt" x="325" y="715">Separate tier34 server</text><text class="sub" x="325" y="744">Health probe; Feed/locker sync</text><text class="sub" x="325" y="768">not in Builder</text>
+<rect class="node" x="640" y="681" width="470" height="112" rx="14"/><text class="nt" x="875" y="715">Deploy preview / Harbor dry-run</text><text class="sub" x="875" y="744">Application preview and packaging</text><text class="sub" x="875" y="768">not production host deployment</text>
+<rect x="45" y="859" width="1110" height="70" rx="12" fill="#FFF6E5" stroke="#D8C49B" stroke-width="2"/><text x="72" y="889" font-size="20" font-weight="700" fill="#685019">Current documented limitations</text><text x="72" y="914" font-size="19" fill="#685019">WASM compile remains a stub · P2P generation is blocked</text>
+<text x="55" y="955" font-size="18" fill="#53697A">Scope: published capability statuses, not a live runtime test or verified production deployment.</text>
+</svg>
