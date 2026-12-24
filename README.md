@@ -30,6 +30,12 @@ A multi-station toolchain (Ocean → Sandstone → Sand → Reef → Shore) with
 - BYOK / gateway / hosted power sources for compile & chat
 - Optional link to **tier34** (Sandbox Server on **`:3001`**) — separate product
 
+### How the documented Builder workflow fits together
+
+![Sandbox Builder: local UI and ready offline Sand template compilation, with optional beta provider, desktop, tier34 and preview/packaging paths. WASM remains a stub and P2P generation is blocked.](./docs/assets/sandbox-builder-workflow.svg)
+
+*Scope:* Public operator documentation describes these capability statuses; the application implementation remains private. This is not a current runtime test or verified production output. [First local UI run](https://ryan-howard-dev.github.io/sandbox-builder-docs/tutorial/first-success.html) · [Ecosystem](https://ryan-howard-dev.github.io/sandbox-builder-docs/explanation/ecosystem.html) · [Product status](https://ryan-howard-dev.github.io/sandbox-builder-docs/status.html) · [Ports and health](https://ryan-howard-dev.github.io/sandbox-builder-docs/reference/ports-and-health.html).
+
 ## Build locally (Sphinx + reStructuredText)
 
 ```bash
