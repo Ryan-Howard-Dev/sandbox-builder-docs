@@ -7,19 +7,20 @@ Application source is private; this repo is docs only.
 
 **https://ryan-howard-dev.github.io/sandbox-builder-docs/**
 
-That site is the Sphinx build (GitHub Pages). Cross-links, toctree, and search work there.  
-Do not treat raw `.rst` files on GitHub as the reading experience — reStructuredText roles like `:doc:` only resolve after Sphinx builds.
+The published site is the Sphinx/GitHub Pages reading experience, with rendered navigation and search. The [documentation build and deployment run](https://github.com/Ryan-Howard-Dev/sandbox-builder-docs/actions/runs/51684112927) completed successfully on 24 December 2026 at source revision [`05939cd`](https://github.com/Ryan-Howard-Dev/sandbox-builder-docs/commit/05939cd03e2fb957f236b32766203041c6702c6a). The current live site was not independently read during this review.
+
+If the rendered site is unavailable, inspect the [source index](./docs/index.rst) and the source links below. Raw `.rst` files are a source reference, not a replacement for Sphinx-rendered navigation and search.
 
 ## Diátaxis map
 
-| Type | Purpose | Start here |
-|------|---------|------------|
-| **Tutorial** | First success | [First success](https://ryan-howard-dev.github.io/sandbox-builder-docs/tutorial/first-success.html) |
-| **How-to** | Task guides | [How-to](https://ryan-howard-dev.github.io/sandbox-builder-docs/howto/power-source.html) |
-| **Reference** | Facts to look up | [Ports & health](https://ryan-howard-dev.github.io/sandbox-builder-docs/reference/ports-and-health.html) |
-| **Explanation** | Concepts | [Ecosystem](https://ryan-howard-dev.github.io/sandbox-builder-docs/explanation/ecosystem.html) |
+| Type | Purpose | Rendered page | Source fallback |
+|------|---------|---------------|-----------------|
+| **Tutorial** | First success | [First success](https://ryan-howard-dev.github.io/sandbox-builder-docs/tutorial/first-success.html) | [Source](./docs/tutorial/first-success.rst) |
+| **How-to** | Task guides | [How-to](https://ryan-howard-dev.github.io/sandbox-builder-docs/howto/power-source.html) | [Source](./docs/howto/power-source.rst) |
+| **Reference** | Facts to look up | [Ports & health](https://ryan-howard-dev.github.io/sandbox-builder-docs/reference/ports-and-health.html) | [Source](./docs/reference/ports-and-health.rst) |
+| **Explanation** | Concepts | [Ecosystem](https://ryan-howard-dev.github.io/sandbox-builder-docs/explanation/ecosystem.html) | [Source](./docs/explanation/ecosystem.rst) |
 
-**Capability map:** [Product status](https://ryan-howard-dev.github.io/sandbox-builder-docs/status.html)
+**Capability map:** [Product status](https://ryan-howard-dev.github.io/sandbox-builder-docs/status.html) · [source](./docs/status.rst). Status provides a documented capability map, not a currently verified product runtime.
 
 ## What Sandbox Builder is
 
