@@ -26,7 +26,13 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
       - name: Build Sphinx HTML
-        run: sphinx-build -b html docs docs/_build/html
+        run: sphinx-build -b html -d "$RUNNER_TEMP/sandbox-builder-doctrees" docs docs/_build/html
+      - name: Verify deployment tree
+        run: |
+          test -f docs/_build/html/index.html
+          test ! -e docs/_build/html/.doctrees
+          cache_files=$(find docs/_build/html -type f \( -name '*.doctree' -o -name '*.pickle' \) -print -quit)
+          test -z "$cache_files"
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
