@@ -33,6 +33,30 @@ jobs:
           test ! -e docs/_build/html/.doctrees
           cache_files=$(find docs/_build/html -type f \( -name '*.doctree' -o -name '*.pickle' \) -print -quit)
           test -z "$cache_files"
+          notice_dir=docs/_static/third-party-notices
+          deployed_notice_dir=docs/_build/html/_static/third-party-notices
+          (
+            cd "$notice_dir"
+            printf '%s\n' \
+              'eead43859a75f77da25f85b9a1493523283476624a11dff7a3a8f08018485cd1  furo-2025.12.19-MIT.txt' \
+              '89a9a9ace8be9e79bdc962823479bf980e4a14777ebe51b37e669f658e6f25ef  normalize.css-8.0.1-MIT.txt' \
+              'ce0cbdfa94ec0b923a9208cf72a6008e5b22c978e38a21b29a821b987b4d63f9  gumshoejs-5.1.2-MIT.txt' \
+              '64c96919bbaf3a13baa0f10e418cc1fc88768ce1b9c07f5b7bf49f0fb23db106  sphinx-8.2.3-BSD-2-Clause.txt' \
+              'dbb357fbf1f11c4125dc15e7fa1a8ff07cd0fe2a88bda07edb86041707cde060  sphinx-basic-ng-1.0.0b2-MIT.txt' \
+              '9068a8782d2fb4c6e432cfa25334efa56f722822180570802bf86e71b6003b1e  webpack-5.100.2-MIT.txt' \
+              'a93dda4c095ef6e82a93684b7a33335419ae81009e5b8fc849353c9886d3ef82  material-design-icons-5.5.55-vendored-MIT.txt' \
+              '496d114c1451e5ae8c19ca5d9e07bac8b8ca442f867bc8ebba19ba8f838bce30  accessible-pygments-0.0.5-BSD-3-Clause.txt' \
+              'a9d66f1d526df02e29dce73436d34e56e8632f46c275bbdffc70569e882f9f17  pygments-2.21.1-BSD-2-Clause.txt' \
+              'afcab584f9ecaf796069d8b3cd2a02e3135d89743a2cf17def2e7935dad91e5d  feather-icons-4.28.0-reference-MIT.txt' \
+              '896d3e36cb41d19f279ce9ffb085a9f0d96e58db59c18f042242ff6c7e78d50f  tabler-icons-2.28.0-reference-MIT.txt' \
+              'd5a3f948ae5cb95bfc4d2f767ef2bf6a778815b0ddb2d1c48037744cf636518e  tabler-icons-3.0.0-reference-MIT.txt' \
+              '5d367fb0a07340571542eb4ee8eb1add62d37b71bad6786a57c2e9a86bf76c70  ant-design-icons-svg-4.6.0-reference-MIT.txt' \
+              | sha256sum --check --strict
+          )
+          for notice in furo-2025.12.19-MIT.txt normalize.css-8.0.1-MIT.txt gumshoejs-5.1.2-MIT.txt sphinx-8.2.3-BSD-2-Clause.txt sphinx-basic-ng-1.0.0b2-MIT.txt webpack-5.100.2-MIT.txt material-design-icons-5.5.55-vendored-MIT.txt accessible-pygments-0.0.5-BSD-3-Clause.txt pygments-2.21.1-BSD-2-Clause.txt feather-icons-4.28.0-reference-MIT.txt tabler-icons-2.28.0-reference-MIT.txt tabler-icons-3.0.0-reference-MIT.txt ant-design-icons-svg-4.6.0-reference-MIT.txt; do
+            cmp -- "$notice_dir/$notice" "$deployed_notice_dir/$notice"
+            grep -Fq "href=\"_static/third-party-notices/$notice\"" docs/_build/html/index.html
+          done
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
