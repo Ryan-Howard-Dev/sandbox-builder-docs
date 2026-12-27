@@ -7,14 +7,19 @@ Pick the lane that matches your constraints (keys, desktop, hosted entitlement).
 Power sources
 -------------
 
-===========  ===========================================================
-Value        Meaning
-===========  ===========================================================
-BYOK         Bring your own API key (provider + key in settings)
-WEBGPU       Product label: **Sovereign / local gateway** (bundled or Labs)
-P2P          Preview / experiment — generation is **not** allowed
-SANDBOX_HOSTED  Server-managed compile (Clerk + entitlement required)
-===========  ===========================================================
+.. list-table::
+   :header-rows: 1
+
+   * - Value
+     - Meaning
+   * - BYOK
+     - Bring your own API key (provider + key in settings)
+   * - WEBGPU
+     - Product label: **Sovereign / local gateway** (bundled or Labs)
+   * - P2P
+     - Preview / experiment — generation is **not** allowed
+   * - SANDBOX_HOSTED
+     - Server-managed compile (Clerk + entitlement required)
 
 .. note::
 

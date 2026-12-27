@@ -7,7 +7,7 @@ Application source is private; this repo is docs only.
 
 **https://ryan-howard-dev.github.io/sandbox-builder-docs/**
 
-The published site is the Sphinx/GitHub Pages reading experience, with rendered navigation and search. The [documentation build and deployment run](https://github.com/Ryan-Howard-Dev/sandbox-builder-docs/actions/runs/51684112927) completed successfully on 24 December 2026 at source revision [`05939cd`](https://github.com/Ryan-Howard-Dev/sandbox-builder-docs/commit/05939cd03e2fb957f236b32766203041c6702c6a). The current live site was not independently read during this review.
+The published site is the Sphinx/GitHub Pages reading experience, with rendered navigation and search. [Documentation workflow run #6](https://github.com/Ryan-Howard-Dev/sandbox-builder-docs/actions/runs/51961114455) completed successfully at source revision [`e8138af`](https://github.com/Ryan-Howard-Dev/sandbox-builder-docs/commit/e8138afea2c8dcc93fa4920fb3962d19c3c934eb), with both the build and deployment jobs successful. [Earlier deployment evidence](https://github.com/Ryan-Howard-Dev/sandbox-builder-docs/actions/runs/51684112927) is retained. This is workflow evidence, not current live-page readback or native application runtime verification.
 
 If the rendered site is unavailable, inspect the [source index](./docs/index.rst) and the source links below. Raw `.rst` files are a source reference, not a replacement for Sphinx-rendered navigation and search.
 

@@ -29,15 +29,21 @@ Billing and managed compile may be soft blockers (process up, feature 503).
 Health probes after deploy
 --------------------------
 
-===============================  =========================
-Endpoint                         Expectation
-===============================  =========================
-``GET /health``                  ``{ ok: true }``
-``GET /api/health``              ``{ ok: true }``
-``GET /ready``                   data dir / DB checks
-``GET /api/billing/status``      plan + Stripe configured
-``GET /api/sand/managed-compile/health``  blockers list
-===============================  =========================
+.. list-table::
+   :header-rows: 1
+
+   * - Endpoint
+     - Expectation
+   * - ``GET /health``
+     - ``{ ok: true }``
+   * - ``GET /api/health``
+     - ``{ ok: true }``
+   * - ``GET /ready``
+     - data dir / DB checks
+   * - ``GET /api/billing/status``
+     - plan + Stripe configured
+   * - ``GET /api/sand/managed-compile/health``
+     - blockers list
 
 CI note
 -------
