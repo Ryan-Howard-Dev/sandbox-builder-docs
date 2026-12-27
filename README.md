@@ -39,12 +39,23 @@ A multi-station toolchain (Ocean → Sandstone → Sand → Reef → Shore) with
 
 ## Build locally (Sphinx + reStructuredText)
 
+From the root of this documentation repository, use the virtual environment's
+own Python interpreter directly. No shell activation is required.
+
+**Linux/macOS (POSIX shell)**
+
 ```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m sphinx -b html docs docs/_build/html
+```
+
+**Windows PowerShell**
+
+```powershell
 python -m venv .venv
-# Windows: .venv\Scripts\activate
-# Linux/macOS: source .venv/bin/activate
-pip install -r requirements.txt
-sphinx-build -b html docs docs/_build/html
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m sphinx -b html docs docs/_build/html
 ```
 
 Open `docs/_build/html/index.html`.

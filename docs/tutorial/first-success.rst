@@ -38,9 +38,19 @@ Steps
 
      http://127.0.0.1:5174/
 
-5. Confirm liveness in another terminal::
+5. Confirm liveness in another terminal.
+
+   Linux or macOS (POSIX shell)::
 
      curl -s http://127.0.0.1:5174/health
+
+   Windows PowerShell (when the Windows curl executable is available)::
+
+     curl.exe -s http://127.0.0.1:5174/health
+
+   Windows PowerShell 5.1 aliases ``curl`` to a different command. Use the
+   explicit executable name above; no alias or shell configuration change is needed.
+   See the `Microsoft curl on Windows documentation <https://learn.microsoft.com/windows/curl/>`_.
 
    You should see JSON with ``ok: true``.
 

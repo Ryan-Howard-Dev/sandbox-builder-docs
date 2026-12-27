@@ -7,9 +7,16 @@ acquire, locker sync, and Connect. It is **not** the Builder UI server.
 Procedure
 ---------
 
-1. Start tier34 from the Music / Sandbox Server project (companion repo)::
+1. From the Music / Sandbox Server project (companion repo), reuse the
+   existing tier34 service if its identity is known and it is healthy. If no
+   service is running, confirm port 3001 is unused before starting it::
 
-     npm run dev:tier34
+     npm run start:tier34
+
+   The companion project's ``dev:tier34`` script terminates the listener on
+   port 3001 before starting. Do not use it for this connection tutorial.
+   If the port is in use by an unrelated or unidentified process, stop here
+   and establish ownership rather than interrupting it.
 
 2. In Builder: **Settings → Ecosystem & tier34**.
 
