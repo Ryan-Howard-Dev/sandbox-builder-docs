@@ -25,10 +25,28 @@ Steps
 
      npm install
 
-2. Copy environment template and leave auth relaxed for local learning::
+2. Initialise the environment file only if it does not already exist.
+   Preserve any existing configuration, including local keys and settings.
 
-     cp .env.example .env
-     # For a first learning run, keep AUTH_REQUIRED unset/false unless you already use Clerk.
+   Linux or macOS (POSIX shell)::
+
+     if [ ! -e .env ] && [ ! -L .env ]; then
+         cp -n .env.example .env
+     fi
+
+   Windows PowerShell::
+
+     if (-not (Test-Path -LiteralPath '.env')) {
+         [System.IO.File]::Copy(
+             (Join-Path $PWD '.env.example'),
+             (Join-Path $PWD '.env'),
+             $false)
+     }
+
+   Do not overwrite an existing file to retry setup. If copying fails, stop
+   and resolve the problem before continuing. For a first learning run, keep
+   AUTH_REQUIRED unset/false unless you already use Clerk. Preserve the
+   intended authentication configuration for any existing deployment.
 
 3. Start the UI server::
 
