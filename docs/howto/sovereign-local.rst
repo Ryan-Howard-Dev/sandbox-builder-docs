@@ -7,12 +7,20 @@ endpoint without installing Ollama or LM Studio yourself.
 Prerequisites
 -------------
 
-* Sandbox Builder **desktop** build (Tauri)
+* Access to the **private** Sandbox Builder application repository, with
+  dependencies installed in its local checkout (see :doc:`/tutorial/first-success`).
+* The application's Tauri desktop build prerequisites for your platform
 * Ability to fetch the llama.cpp ``llama-server`` sidecar for your platform
 * Disk space for a GGUF model
 
 Procedure
 ---------
+
+Run the terminal commands from the root of the private application checkout,
+not from this public documentation repository. The public repository contains
+neither the application ``package.json`` nor the sidecar scripts. The commands
+below document the private application workflow; their availability depends on
+your application checkout.
 
 1. Fetch the inference sidecar (example for maintained Windows x64 packaging)::
 
